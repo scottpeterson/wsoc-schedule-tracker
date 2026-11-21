@@ -1,33 +1,36 @@
 {
-  "fetched_at": "2026-11-11T13:40:13-06:00",
+  "fetched_at": "2026-11-21T13:22:51-06:00",
   "record": [
-    "Overall    14-1-1  .906",
+    "Overall    17-1-1  .921",
     "Conference 6-0-1  .929",
-    "Streak     W3",
-    "Home       7-0-1",
+    "Streak     W6",
+    "Home       8-0-1",
     "Away       7-1",
-    "Neutral    0-0"
+    "Neutral    2-0"
   ],
   "text_schedule": [
-    "Sep 1 (Tue)    4 PM CT      Home      Kalamazoo               Chicago, IL | Stagg Field                                                  W 4-1",
-    "Sep 4 (Fri)    4 PM CT      Home      Macalester              Chicago, IL | Stagg Grass Field                                            W 4-1",
-    "Sep 9 (Wed)    4 PM CT      Home      North Park              Chicago, IL | Stagg Grass Field                                            W 3-0",
-    "Sep 11 (Fri)   4:30 PM PT   Away      Pomona-Pitzer           Claremont, CA | Pomona-Pitzer Soccer Stadium                               W 1-0",
-    "Sep 13 (Sun)   11 AM PT     Away      Redlands                Redlands, CA | Farquhar Field                                              W 5-0",
-    "Sep 19 (Sat)   2 PM CT      Away      Wheaton (IL)            Wheaton, IL | Joe Bean Stadium                                             W 3-0",
-    "Sep 23 (Wed)   7 PM ET      Away      Calvin                  Grand Rapids, MI | Calvin Soccer Stadium                                   L 0-1",
-    "Sep 26 (Sat)   1 PM CT      Home      Hope                    Chicago, IL | Stagg Grass Field                                            W 2-0",
-    "Sep 30 (Wed)   4 PM CT      Home      North Central (IL)      Chicago, IL | Stagg Grass Field",
-    "Oct 3 (Sat)    8:30 PM ET   Away      New York University     Newark, NJ | Lubetkin Field at Malcolm Simon Stadium (NJIT)                W 1-0",
-    "Oct 10 (Sat)   1:30 PM CT   Home      Carnegie Mellon         Chicago, IL | Stagg Grass Fields                                           W 2-1",
-    "Oct 17 (Sat)   1:30 PM ET   Away      Case Western Reserve    Cleveland, OH | DiSanto Field                                              W 4-0",
-    "Oct 23 (Fri)   3 PM CT      Home      Emory                   Chicago, IL | Stagg Grass Fields                                           W 2-0",
-    "Oct 25 (Sun)   1:30 PM CT   Home      Rochester               Chicago, IL | Stagg Grass Fields                                           T 0-0",
-    "Oct 29 (Thu)   6 PM CT      Away      Illinois Tech           Chicago, IL |  Stuart Field                                                W 1-0",
-    "Oct 31 (Sat)   1:30 PM ET   Away      Brandeis                Waltham, MA |  Gordon Field                                                W 1-0",
-    "Nov 7 (Sat)    2 PM CT      Home      WashU                   Chicago, IL | Stagg Grass Fields                                           W 2-1",
-    "Nov 14 (Sat)   5 PM CT      Neutral   UW-Superior             Dubuque, IA | Rock Bowl",
-    "Nov 15 (Sun)   6 PM CT      Neutral   Loras / St. Catherine   Dubuque, IA | Rock Bowl"
+    "Sep 1 (Tue)    4 PM CT      Home      Kalamazoo                          Chicago, IL | Stagg Field                                                  W 4-1",
+    "Sep 4 (Fri)    4 PM CT      Home      Macalester                         Chicago, IL | Stagg Grass Field                                            W 4-1",
+    "Sep 9 (Wed)    4 PM CT      Home      North Park                         Chicago, IL | Stagg Grass Field                                            W 3-0",
+    "Sep 11 (Fri)   4:30 PM PT   Away      Pomona-Pitzer                      Claremont, CA | Pomona-Pitzer Soccer Stadium                               W 1-0",
+    "Sep 13 (Sun)   11 AM PT     Away      Redlands                           Redlands, CA | Farquhar Field                                              W 5-0",
+    "Sep 19 (Sat)   2 PM CT      Away      Wheaton (IL)                       Wheaton, IL | Joe Bean Stadium                                             W 3-0",
+    "Sep 23 (Wed)   7 PM ET      Away      Calvin                             Grand Rapids, MI | Calvin Soccer Stadium                                   L 0-1",
+    "Sep 26 (Sat)   1 PM CT      Home      Hope                               Chicago, IL | Stagg Grass Field                                            W 2-0",
+    "Sep 30 (Wed)   4 PM CT      Home      North Central (IL)                 Chicago, IL | Stagg Grass Field",
+    "Oct 3 (Sat)    8:30 PM ET   Away      New York University                Newark, NJ | Lubetkin Field at Malcolm Simon Stadium (NJIT)                W 1-0",
+    "Oct 10 (Sat)   1:30 PM CT   Home      Carnegie Mellon                    Chicago, IL | Stagg Grass Fields                                           W 2-1",
+    "Oct 17 (Sat)   1:30 PM ET   Away      Case Western Reserve               Cleveland, OH | DiSanto Field                                              W 4-0",
+    "Oct 23 (Fri)   3 PM CT      Home      Emory                              Chicago, IL | Stagg Grass Fields                                           W 2-0",
+    "Oct 25 (Sun)   1:30 PM CT   Home      Rochester                          Chicago, IL | Stagg Grass Fields                                           T 0-0",
+    "Oct 29 (Thu)   6 PM CT      Away      Illinois Tech                      Chicago, IL |  Stuart Field                                                W 1-0",
+    "Oct 31 (Sat)   1:30 PM ET   Away      Brandeis                           Waltham, MA |  Gordon Field                                                W 1-0",
+    "Nov 7 (Sat)    2 PM CT      Home      WashU                              Chicago, IL | Stagg Grass Fields                                           W 2-1",
+    "Nov 14 (Sat)   5 PM CT      Neutral   UW-Superior                        Dubuque, IA | Rock Bowl                                                    W 6-0",
+    "Nov 15 (Sun)   6 PM CT      Neutral   St. Catherine                      Dubuque, IA | Rock Bowl                                                    W 3-0",
+    "Nov 20 (Fri)   11 AM CT     Home      Lynchburg                          Chicago, IL | Stagg Grass Fields                                           W 3-2",
+    "Nov 20 (Fri)   1:30 PM CT   Neutral   #14 Calvin vs. #15 William Smith   Chicago, IL | Stagg Grass Fields",
+    "Nov 21 (Sat)   1 PM CT      Home      Calvin                             Chicago, IL | Stagg Grass Fields"
   ],
   "games": [
     {
@@ -117,13 +120,28 @@
     },
     {
       "key": "Nov 14 (Sat) | UW-Superior",
-      "row": "Nov 14 (Sat) | 5 PM CT | vs | UW-Superior | NCAA First Round | Watch (Free) | Tournament Info | Dubuque, IA | Rock Bowl",
-      "full": "Nov 14 (Sat) | 5 PM CT | vs | UW-Superior | NCAA First Round | Watch (Free) | Live Stats | Tournament Info | History | Dubuque, IA | Rock Bowl | Dubuque, IA | Rock Bowl | Watch (Free) | Live Stats | Tournament Info | History"
+      "row": "Nov 14 (Sat) | 5 PM CT | vs | UW-Superior | NCAA First Round | Tournament Site | Postgame Press Conference | NCAA Program | Dubuque, IA | Rock Bowl | W, | 6-0",
+      "full": "Nov 14 (Sat) | 5 PM CT | vs | UW-Superior | NCAA First Round | Box Score | Recap | Game Notes | Tournament Site | Postgame Press Conference | NCAA Program | Dubuque, IA | Rock Bowl | W, | 6-0 | Box Score | Recap | Game Notes | Tournament Site | Postgame Press Conference | NCAA Program | History | Hide/Show Additional Information For UW-Superior - November 14, 2026"
     },
     {
-      "key": "Nov 15 (Sun) | Loras / St. Catherine",
-      "row": "Nov 15 (Sun) | 6 PM CT | vs | Loras / St. Catherine | NCAA Second Round | Watch (Free) | Tournament Info | Dubuque, IA | Rock Bowl",
-      "full": "Nov 15 (Sun) | 6 PM CT | vs | Loras / St. Catherine | NCAA Second Round | Watch (Free) | Live Stats | Tournament Info | Dubuque, IA | Rock Bowl | Dubuque, IA | Rock Bowl | Watch (Free) | Live Stats | Tournament Info"
+      "key": "Nov 15 (Sun) | St. Catherine",
+      "row": "Nov 15 (Sun) | 6 PM CT | vs | St. Catherine | NCAA Second Round | Tournament Site | Postgame Press Conference | NCAA Program | Dubuque, IA | Rock Bowl | W, | 3-0",
+      "full": "Nov 15 (Sun) | 6 PM CT | vs | St. Catherine | NCAA Second Round | Box Score | Recap | Tournament Site | Postgame Press Conference | NCAA Program | Dubuque, IA | Rock Bowl | W, | 3-0 | Box Score | Recap | Tournament Site | Postgame Press Conference | NCAA Program | History | Hide/Show Additional Information For St. Catherine - November 15, 2026"
+    },
+    {
+      "key": "Nov 20 (Fri) | Lynchburg",
+      "row": "Nov 20 (Fri) | 11 AM CT | vs | Lynchburg | Sectional Semifinal | Tournament Site | Postgame Press Conference | NCAA Program | Chicago, IL | Stagg Grass Fields | W, | 3-2 | (2OT)",
+      "full": "Nov 20 (Fri) | 11 AM CT | vs | Lynchburg | Sectional Semifinal | Box Score | Recap | Game Notes | Tournament Site | Postgame Press Conference | NCAA Program | Chicago, IL | Stagg Grass Fields | W, | 3-2 | (2OT) | Box Score | Recap | Game Notes | Tournament Site | Postgame Press Conference | NCAA Program | History | Hide/Show Additional Information For Lynchburg - November 20, 2026"
+    },
+    {
+      "key": "Nov 20 (Fri) | #14 Calvin vs. #15 William Smith",
+      "row": "Nov 20 (Fri) | 1:30 PM CT | #14 Calvin vs. #15 William Smith | Sectional Semifinal | Tournament Site | NCAA Program | Chicago, IL | Stagg Grass Fields | CALV (W, 1-0)",
+      "full": "Nov 20 (Fri) | 1:30 PM CT | #14 Calvin vs. #15 William Smith | Sectional Semifinal | Box Score | Tournament Site | NCAA Program | Chicago, IL | Stagg Grass Fields | CALV (W, 1-0) | Box Score | Tournament Site | NCAA Program"
+    },
+    {
+      "key": "Nov 21 (Sat) | Calvin",
+      "row": "Nov 21 (Sat) | 1 PM CT | vs | #14 | Calvin | Sectional Final | Watch (Free) | Tournament Site | NCAA Program | Chicago, IL | Stagg Grass Fields",
+      "full": "Nov 21 (Sat) | 1 PM CT | vs | #14 | Calvin | Sectional Final | Watch (Free) | Live Stats | Preview | Tournament Site | NCAA Program | History | Chicago, IL | Stagg Grass Fields | Chicago, IL | Stagg Grass Fields | Watch (Free) | Live Stats | Preview | Tournament Site | NCAA Program | History | Hide/Show Additional Information For Calvin - November 21, 2026"
     }
   ]
 }

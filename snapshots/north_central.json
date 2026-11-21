@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-11-11T13:40:13-06:00",
+  "fetched_at": "2026-11-21T13:22:51-06:00",
   "record": [
-    "Overall    15-0-2  .941",
+    "Overall    17-0-2  .947",
     "Conference 7-0-1  .938",
-    "Streak     T1",
-    "Home       9-0-2",
+    "Streak     W2",
+    "Home       11-0-2",
     "Away       6-0",
     "Neutral    0-0"
   ],
@@ -27,10 +27,10 @@
     "Oct 28 (Wed)   7 PM        Away      Augustana College (IL)               Rock Island, Ill. (Thorson-Lucken Field)                   W 3-0",
     "Nov 4 (Wed)    7:30 PM     Home      Wheaton College (Ill.)               Naperville, Ill. (Benedetti-Wehrli Stadium)                W 3-0",
     "Nov 7 (Sat)    1 PM        Home      Elmhurst University                  Naperville, Ill. (Benedetti-Wehrli Stadium)                T 1-1",
-    "Nov 14 (Sat)   5 PM        Home      Webster University                   Naperville, Ill. (Benedetti-Wehrli Stadium)",
+    "Nov 14 (Sat)   5 PM        Home      Webster University                   Naperville, Ill. (Benedetti-Wehrli Stadium)                W 9-0",
     "Nov 14 (Sat)   7:30 PM     Home      Denison vs Cal Lutheran              Naperville, Ill. (Benedetti-Wehrli Stadium)",
-    "Nov 15 (Sun)   7 PM        Home      NCAA Tournament                      Naperville, Ill. (Benedetti-Wehrli Stadium)",
-    "Nov 20 (Fri)   TBA         Neutral   NCAA Tournament                      TBA",
+    "Nov 15 (Sun)   7 PM        Home      California Lutheran University       Naperville, Ill. (Benedetti-Wehrli Stadium)                W 3-1",
+    "Nov 21 (Sat)   1:30 PM     Neutral   Trinity University (Texas)           St. Louis, Mo. (Francis Olympic Field)",
     "Dec 4 (Fri)    TBA         Neutral   NCAA Tournament                      TBA"
   ],
   "games": [
@@ -126,23 +126,23 @@
     },
     {
       "key": "Nov 14 (Sat) | Webster University",
-      "row": "Nov 14 (Sat) | 5 PM | vs | Webster University | NCAA First Round | Watch | Bracket | Naperville, Ill. | Benedetti-Wehrli Stadium",
-      "full": "Nov 14 (Sat) | 5 PM | vs | Webster University | NCAA First Round | Watch | Live Stats | Bracket | History | Naperville, Ill. | Benedetti-Wehrli Stadium | Naperville, Ill. | Benedetti-Wehrli Stadium | Watch | Live Stats | Bracket | History"
+      "row": "Nov 14 (Sat) | 5 PM | vs | Webster University | NCAA First Round | Bracket | Naperville, Ill. | Benedetti-Wehrli Stadium | W, | 9-0",
+      "full": "Nov 14 (Sat) | 5 PM | vs | Webster University | NCAA First Round | Box Score | Recap | Bracket | Naperville, Ill. | Benedetti-Wehrli Stadium | W, | 9-0 | Box Score | Recap | Bracket | History | Hide/Show Additional Information For Webster University - November 14, 2026"
     },
     {
       "key": "Nov 14 (Sat) | Denison vs Cal Lutheran",
-      "row": "Nov 14 (Sat) | 7:30 PM | vs | Denison vs Cal Lutheran | NCAA First Round | Watch | Bracket | Naperville, Ill. | Benedetti-Wehrli Stadium",
-      "full": "Nov 14 (Sat) | 7:30 PM | vs | Denison vs Cal Lutheran | NCAA First Round | Watch | Live Stats | Bracket | History | Naperville, Ill. | Benedetti-Wehrli Stadium | Naperville, Ill. | Benedetti-Wehrli Stadium | Watch | Live Stats | Bracket | History"
+      "row": "Nov 14 (Sat) | 7:30 PM | vs | Denison vs Cal Lutheran | NCAA First Round | Bracket | Naperville, Ill. | Benedetti-Wehrli Stadium | CLU- 2 DEN-1",
+      "full": "Nov 14 (Sat) | 7:30 PM | vs | Denison vs Cal Lutheran | NCAA First Round | Bracket | Naperville, Ill. | Benedetti-Wehrli Stadium | CLU- 2 DEN-1 | Bracket | History"
     },
     {
-      "key": "Nov 15 (Sun) | NCAA Tournament",
-      "row": "Nov 15 (Sun) | 7 PM | vs | NCAA Tournament | NCAA Second Round | Bracket | Naperville, Ill. | Benedetti-Wehrli Stadium",
-      "full": "Nov 15 (Sun) | 7 PM | vs | NCAA Tournament | NCAA Second Round | Live Stats | Bracket | History | Naperville, Ill. | Benedetti-Wehrli Stadium | Naperville, Ill. | Benedetti-Wehrli Stadium | Live Stats | Bracket | History"
+      "key": "Nov 15 (Sun) | California Lutheran University",
+      "row": "Nov 15 (Sun) | 7 PM | vs | California Lutheran University | NCAA Second Round | Bracket | Naperville, Ill. | Benedetti-Wehrli Stadium | W, | 3-1",
+      "full": "Nov 15 (Sun) | 7 PM | vs | California Lutheran University | NCAA Second Round | Box Score | Recap | Bracket | Naperville, Ill. | Benedetti-Wehrli Stadium | W, | 3-1 | Box Score | Recap | Bracket | History | Hide/Show Additional Information For California Lutheran University - November 15, 2026"
     },
     {
-      "key": "Nov 20 (Fri) | NCAA Tournament",
-      "row": "Nov 20 (Fri) | Nov 22 (Sun) | TBA | NCAA Tournament | NCAA Third and Fourth Round",
-      "full": "Nov 20 (Fri) | Nov 22 (Sun) | TBA | NCAA Tournament | NCAA Third and Fourth Round | History | TBA | History"
+      "key": "Nov 21 (Sat) | Trinity University (Texas)",
+      "row": "Nov 21 (Sat) | 1:30 PM | Trinity University (Texas) | NCAA Third Round / Hosted by Washington University in St. Louis | Watch | NCAA Tournament Preview | St. Louis, Mo. | Francis Olympic Field",
+      "full": "Nov 21 (Sat) | 1:30 PM | Trinity University (Texas) | NCAA Third Round / Hosted by Washington University in St. Louis | Watch | Live Stats | NCAA Tournament Preview | History | St. Louis, Mo. | Francis Olympic Field | St. Louis, Mo. | Francis Olympic Field | Watch | Live Stats | NCAA Tournament Preview | History"
     },
     {
       "key": "Dec 4 (Fri) | NCAA Tournament",
