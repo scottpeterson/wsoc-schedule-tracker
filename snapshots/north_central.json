@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-11-21T13:22:51-06:00",
+  "fetched_at": "2026-12-02T04:58:02-06:00",
   "record": [
-    "Overall    17-0-2  .947",
+    "Overall    17-1-2  .900",
     "Conference 7-0-1  .938",
-    "Streak     W2",
+    "Streak     L1",
     "Home       11-0-2",
     "Away       6-0",
-    "Neutral    0-0"
+    "Neutral    0-1"
   ],
   "text_schedule": [
     "Sep 1 (Tue)    7 PM        Home      Illinois Institute of Technology     Naperville, Ill. (Benedetti-Wehrli Stadium)                W 3-1",
@@ -30,8 +30,7 @@
     "Nov 14 (Sat)   5 PM        Home      Webster University                   Naperville, Ill. (Benedetti-Wehrli Stadium)                W 9-0",
     "Nov 14 (Sat)   7:30 PM     Home      Denison vs Cal Lutheran              Naperville, Ill. (Benedetti-Wehrli Stadium)",
     "Nov 15 (Sun)   7 PM        Home      California Lutheran University       Naperville, Ill. (Benedetti-Wehrli Stadium)                W 3-1",
-    "Nov 21 (Sat)   1:30 PM     Neutral   Trinity University (Texas)           St. Louis, Mo. (Francis Olympic Field)",
-    "Dec 4 (Fri)    TBA         Neutral   NCAA Tournament                      TBA"
+    "Nov 21 (Sat)   1:30 PM     Neutral   Trinity University (Texas)           St. Louis, Mo. (Francis Olympic Field)                     L 0-2"
   ],
   "games": [
     {
@@ -141,13 +140,8 @@
     },
     {
       "key": "Nov 21 (Sat) | Trinity University (Texas)",
-      "row": "Nov 21 (Sat) | 1:30 PM | Trinity University (Texas) | NCAA Third Round / Hosted by Washington University in St. Louis | Watch | NCAA Tournament Preview | St. Louis, Mo. | Francis Olympic Field",
-      "full": "Nov 21 (Sat) | 1:30 PM | Trinity University (Texas) | NCAA Third Round / Hosted by Washington University in St. Louis | Watch | Live Stats | NCAA Tournament Preview | History | St. Louis, Mo. | Francis Olympic Field | St. Louis, Mo. | Francis Olympic Field | Watch | Live Stats | NCAA Tournament Preview | History"
-    },
-    {
-      "key": "Dec 4 (Fri) | NCAA Tournament",
-      "row": "Dec 4 (Fri) | Dec 6 (Sun) | TBA | NCAA Tournament | NCAA Semifinal and National Championship",
-      "full": "Dec 4 (Fri) | Dec 6 (Sun) | TBA | NCAA Tournament | NCAA Semifinal and National Championship | History | TBA | History"
+      "row": "Nov 21 (Sat) | 1:30 PM | vs | Trinity University (Texas) | NCAA Third Round / Hosted by Washington University in St. Louis | St. Louis, Mo. | Francis Olympic Field | L, | 0-2",
+      "full": "Nov 21 (Sat) | 1:30 PM | vs | Trinity University (Texas) | NCAA Third Round / Hosted by Washington University in St. Louis | Box Score | Recap | St. Louis, Mo. | Francis Olympic Field | L, | 0-2 | Box Score | Recap | History | Hide/Show Additional Information For Trinity University (Texas) - November 21, 2026"
     }
   ]
 }

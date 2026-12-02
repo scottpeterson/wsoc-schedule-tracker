@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-11-21T13:22:51-06:00",
+  "fetched_at": "2026-12-02T04:58:03-06:00",
   "record": [
-    "Overall    17-1-1  .921",
+    "Overall    17-2-1  .875",
     "Conference 6-0-1  .929",
-    "Streak     W6",
-    "Home       8-0-1",
+    "Streak     L1",
+    "Home       8-1-1",
     "Away       7-1",
     "Neutral    2-0"
   ],
@@ -30,7 +30,7 @@
     "Nov 15 (Sun)   6 PM CT      Neutral   St. Catherine                      Dubuque, IA | Rock Bowl                                                    W 3-0",
     "Nov 20 (Fri)   11 AM CT     Home      Lynchburg                          Chicago, IL | Stagg Grass Fields                                           W 3-2",
     "Nov 20 (Fri)   1:30 PM CT   Neutral   #14 Calvin vs. #15 William Smith   Chicago, IL | Stagg Grass Fields",
-    "Nov 21 (Sat)   1 PM CT      Home      Calvin                             Chicago, IL | Stagg Grass Fields"
+    "Nov 21 (Sat)   1 PM CT      Home      Calvin                             Chicago, IL | Stagg Grass Fields                                           L 1-2"
   ],
   "games": [
     {
@@ -140,8 +140,8 @@
     },
     {
       "key": "Nov 21 (Sat) | Calvin",
-      "row": "Nov 21 (Sat) | 1 PM CT | vs | #14 | Calvin | Sectional Final | Watch (Free) | Tournament Site | NCAA Program | Chicago, IL | Stagg Grass Fields",
-      "full": "Nov 21 (Sat) | 1 PM CT | vs | #14 | Calvin | Sectional Final | Watch (Free) | Live Stats | Preview | Tournament Site | NCAA Program | History | Chicago, IL | Stagg Grass Fields | Chicago, IL | Stagg Grass Fields | Watch (Free) | Live Stats | Preview | Tournament Site | NCAA Program | History | Hide/Show Additional Information For Calvin - November 21, 2026"
+      "row": "Nov 21 (Sat) | 1 PM CT | vs | #14 | Calvin | Sectional Final | Tournament Site | NCAA Program | Chicago, IL | Stagg Grass Fields | L, | 1-2",
+      "full": "Nov 21 (Sat) | 1 PM CT | vs | #14 | Calvin | Sectional Final | Box Score | Recap | Tournament Site | NCAA Program | Chicago, IL | Stagg Grass Fields | L, | 1-2 | Box Score | Recap | Tournament Site | NCAA Program | History | Hide/Show Additional Information For Calvin - November 21, 2026"
     }
   ]
 }
