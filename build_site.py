@@ -163,7 +163,7 @@ def fields_html(fields):
     parts = []
     for name in FIELD_ORDER:
         if name in fields:
-            parts.append(f"<dt>{esc(name)}</dt><dd>{esc(fields[name])}</dd>")
+            parts.append(f'<dt>{esc(name)}</dt><dd data-ste="quote">{esc(fields[name])}</dd>')
     return "<dl>" + "".join(parts) + "</dl>"
 
 
@@ -181,9 +181,9 @@ def school_card(school):
     overall = re.sub(r"\s+", " ", next((r for r in snap["record"] if r.startswith("Overall")), ""))
     checked = datetime.fromisoformat(snap["fetched_at"]).strftime("%Y-%m-%d %H:%M") + " Central"
     return (f'<div class="card">{head}<div class="body">'
-            f'<p class="status" style="color:var(--c-{school["slug"]})">{esc(status)}</p>'
+            f'<p class="status" style="color:var(--c-{school["slug"]})" data-ste="quote">{esc(status)}</p>'
             f'{fields_html(fields)}'
-            f'<p class="meta">{esc(overall)}<br>Checked {esc(checked)} &middot; <a href="{esc(school["schedule_url"])}">schedule page</a></p>'
+            f'<p class="meta"><span data-ste="quote">{esc(overall)}</span><br>Checked {esc(checked)} &middot; <a href="{esc(school["schedule_url"])}">schedule page</a></p>'
             f'</div></div>')
 
 
@@ -207,7 +207,7 @@ def diff_table(old_fields, new_fields):
     for name in FIELD_ORDER:
         before, after = old_fields.get(name, ""), new_fields.get(name, "")
         if before != after:
-            rows.append(f"<tr><td>{esc(name)}</td><td>{esc(before) or '&mdash;'}</td><td>{esc(after) or '&mdash;'}</td></tr>")
+            rows.append(f"<tr><td>{esc(name)}</td><td data-ste=\"quote\">{esc(before) or '&mdash;'}</td><td data-ste=\"quote\">{esc(after) or '&mdash;'}</td></tr>")
     if not rows:
         return "<p class=\"small\">Only expanded details changed.</p>"
     return "<table><thead><tr><th>Field</th><th>Before</th><th>After</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table>"
@@ -221,7 +221,7 @@ def record_table(old, new):
     for line in new:
         name, _, value = re.sub(r"\s+", " ", line).partition(" ")
         pairs.setdefault(name, ["", ""])[1] = value
-    rows = [f"<tr><td>{esc(k)}</td><td>{esc(v[0])}</td><td>{esc(v[1])}</td></tr>" for k, v in pairs.items() if v[0] != v[1]]
+    rows = [f"<tr><td>{esc(k)}</td><td data-ste=\"quote\">{esc(v[0])}</td><td data-ste=\"quote\">{esc(v[1])}</td></tr>" for k, v in pairs.items() if v[0] != v[1]]
     return "<table><thead><tr><th>Record line</th><th>Before</th><th>After</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table>"
 
 
@@ -244,7 +244,7 @@ def change_log_html():
             body = record_table(event["old"], event["new"])
         elif kind == "changed":
             title = f"{school}: game listing changed"
-            body = f'<p class="small">{esc(event["key"].replace(" | ", ", "))}</p>' + diff_table(structure_row(event["old"]), structure_row(event["new"]))
+            body = f'<p class="small" data-ste="quote">{esc(event["key"].replace(" | ", ", "))}</p>' + diff_table(structure_row(event["old"]), structure_row(event["new"]))
         elif kind == "added":
             title = f"{school}: game added"
             body = fields_html(structure_row(event["new"]))
@@ -253,7 +253,7 @@ def change_log_html():
             body = fields_html(structure_row(event["old"]))
         else:
             title = f"{school}: expanded details changed"
-            body = f'<p class="small">{esc(event.get("key", "").replace(" | ", ", "))}</p>'
+            body = f'<p class="small" data-ste="quote">{esc(event.get("key", "").replace(" | ", ", "))}</p>'
         blocks.append(f'<div class="event"><h3>{esc(when)} &middot; {esc(title)}</h3>{body}</div>')
     return "\n".join(blocks)
 
@@ -269,6 +269,7 @@ def main():
 <meta name="theme-color" content="#faf7f4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#161312" media="(prefers-color-scheme: dark)">
 <title>Chicago and North Central Kerfuffle</title>
+<meta name="ste-allow" content="III, II, CT, ET, IA, MA, OH, PK, TBA, DIII, NPI, CCIW, UAA">
 <meta name="description" content="How UChicago, North Central (IL), and the NCAA list the September 30, 2026 women's soccer game the teams did not play. Updated about every 10 days.">
 <link rel="icon" href="assets/uchicago.png">
 <script data-goatcounter="https://chicagoandnorthcentralkerfuffle.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -276,7 +277,7 @@ def main():
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
 <style>{CSS}</style></head><body><main>
 <div class="top"><div><h1>The Chicago and North Central Kerfuffle</h1>
-<p class="sub">UChicago and North Central (IL) did not play their September 30, 2026 women's soccer game. UChicago lists it as a forfeit. North Central lists it as postponed. The NCAA lists it as canceled. This page checks both schools' schedule pages about every 10 days and records every change.</p></div>
+<p class="sub">UChicago and North Central (IL) did not play their September 30, 2026 women's soccer game. UChicago lists it as a forfeit. North Central lists it as postponed. The NCAA lists it as canceled. The tracker checks both schools' schedule pages about every 10 days and records each change.</p></div>
 <div class="ctl"><span class="seglabel" id="lbl-theme">Theme</span><div class="seg" role="group" aria-labelledby="lbl-theme"><button type="button" class="th" data-theme="light">Light</button><button type="button" class="th" data-theme="dark">Dark</button></div></div></div>
 <h2 id="now">Current listings</h2>
 <div class="cards">
@@ -285,12 +286,11 @@ def main():
 </div>
 {story}
 <h2 id="changes">Change log</h2>
-<p class="small">Every change to either school's schedule page, newest first.</p>
 {change_log_html()}
 <section class="musings">
 <h2 id="musings">Scott's Musings</h2>
 <p class="note">This is my opinion. The sections above cite their sources. This box does not, and I have no idea what occurred in the Chicago vs. North Central (IL) game.</p>
-<blockquote>
+<blockquote data-ste="quote">
 <p>&ldquo;The NCAA may very well have a good reason for the rule that a game that has not started can only be a no-contest, but especially in the NPI world, it creates some perverse incentives.</p>
 <p>A team that is above the at-large cutline (either real or projected, depending on the time in the season), doesn't have much of an incentive to play a final game, especially one they might lose. This creates the incentive to &ldquo;invent&rdquo; a reason to not play the game.</p>
 <p>I assumed that pure pride, decency, competitiveness, or conference-specific rules would prevent such occurrences.</p>
@@ -299,7 +299,7 @@ def main():
 </section>
 <section class="more">
 <h2 id="more">More Division III numbers</h2>
-<p>This page is a side project of <a href="https://thed3statlab.com/">The D3 Stat Lab</a>, an independent Division III women's basketball analytics site. It publishes NCAA Power Index (NPI) rankings, season simulations with tournament odds, composite ratings, and conference rankings through the season. If the NPI angle in this story interests you, that site explains and tracks the metric.</p>
+<p>The Chicago and North Central Kerfuffle is a side project of <a href="https://thed3statlab.com/">The D3 Stat Lab</a>, an independent Division III women's basketball analytics site. It publishes NCAA Power Index (NPI) rankings, season simulations with tournament odds, composite ratings, and conference rankings through the season. If the NPI angle in this story interests you, that site explains and tracks the metric.</p>
 </section>
 <footer>Built {esc(built)} Central. This site is not affiliated with either school, the CCIW, the UAA, or the NCAA. Schedule data comes from the schools' public schedule pages. Quotes come from the linked public posts. Logos belong to their schools.</footer>
 </main><script>{JS}</script></body></html>

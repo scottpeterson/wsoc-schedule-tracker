@@ -53,7 +53,7 @@ USER_AGENT = (
 )
 TIMEOUT_SECONDS = 30
 
-# Link labels and UI chrome. The parser drops these tokens because they carry no schedule fact.
+# Link labels and UI chrome. The parser drops these tokens because they have no schedule fact.
 NOISE_PATTERNS = [
     r"^Recap$", r"^History$", r"^Box ?Score$", r"^Stats$", r"^Live Stats$",
     r"^Photos$", r"^Video$", r"^Audio$", r"^Tickets$", r"^Game Notes$",

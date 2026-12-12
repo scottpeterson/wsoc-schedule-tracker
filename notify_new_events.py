@@ -1,9 +1,9 @@
 #!/opt/homebrew/bin/python3
 """
 Send one macOS notification for each change event in changes.jsonl that the
-Mac did not announce yet. It works whichever runner detected the change, the
-Mac or GitHub Actions, because run_hourly.sh pulls the repo first. The script
-keeps its progress in .notified_through (untracked).
+Mac did not announce yet. Because run_hourly.sh pulls the repo first, the
+script sees changes that the Mac or GitHub Actions detected. The script keeps its
+progress in .notified_through (untracked).
 """
 
 import json
