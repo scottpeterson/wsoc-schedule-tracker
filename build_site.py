@@ -33,28 +33,29 @@ CSS = """
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--edge:rgba(255,255,255,.1);--bg:#161312;--fg:#ecece6;--muted:#a3a39b;--card:#221c1b;--line:#3a302e;--gray:#2a2524;--link:#7fb3e6;--accent:#7fb3e6;--ncaa:#6fa8dc;--ncaa-fill:#1d5a94;--shadow:0 1px 2px rgba(0,0,0,.4),0 2px 8px rgba(0,0,0,.35);--c-north_central:#ff7a7a;--c-uchicago:#f29b9b}}
 .top{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px 24px}.top>div:first-child{flex:1 1 520px}
 .ctl{display:flex;flex-direction:column;gap:4px}.seglabel{font-size:var(--fs-caption);letter-spacing:.027em;font-weight:500;color:var(--muted);padding-left:2px}
-.seg{display:inline-flex;align-items:stretch;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}.seg button{border:0;background:transparent;color:var(--muted);height:var(--control-h);padding:0 14px;font:inherit;font-size:var(--fs-body);cursor:pointer;min-width:44px}.seg button+button{border-left:1px solid var(--line)}
-.seg button.active{background:var(--accent);color:#fff;font-weight:600}.seg button.active::before{content:"\\2713\\00a0"}:root[data-theme="dark"] .seg button.active{color:#161312}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .seg button.active{color:#161312}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:400 var(--fs-body)/1.5 var(--font-sans)}
+.seg{display:inline-flex;align-items:stretch;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}.seg button{display:inline-flex;align-items:center;justify-content:center;gap:4px;border:0;background:transparent;color:var(--muted);min-height:var(--control-h);padding:4px 12px;font:inherit;font-size:var(--fs-body);cursor:pointer;min-width:min-content}.seg button+button{border-left:1px solid var(--line)}
+.seg button::before{content:"";display:inline-block;width:.8em;text-align:left}.seg button.active{background:var(--accent);color:#fff;font-weight:600}.seg button.active::before{content:"\\2713"}
+.seg .lbl{display:inline-flex;flex-direction:column}.seg .lbl::after{content:attr(data-t);font-weight:600;height:0;overflow:hidden;visibility:hidden}:root[data-theme="dark"] .seg button.active{color:#161312}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .seg button.active{color:#161312}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:400 var(--fs-body)/1.5 var(--font-sans);overflow-wrap:break-word}
 code,kbd,samp,pre{font-family:var(--font-mono);font-weight:400}:not(pre)>code{font-size:.875em}
 h1,h2,h3,h4,strong,b,th{font-weight:600}h1,h2{letter-spacing:-.01em}button{font:inherit}
-main{max-width:900px;margin:0 auto;padding:24px 16px 64px}h1{font-size:var(--fs-h1);line-height:1.15;margin:.2em 0}h2{font-size:var(--fs-h2);margin-top:2em;border-bottom:1px solid var(--line);padding-bottom:.25em}
+main{max-width:900px;margin:0 auto;padding:24px 16px 64px}h1{font-size:var(--fs-h1);line-height:1.15;margin:.2em 0}h2{font-size:var(--fs-h2);margin-top:2em}h2,h3{line-height:1.2}
 p.sub{color:var(--muted);margin-bottom:1.5em}a{color:var(--link)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17.5rem,100%),1fr));gap:16px}
 .card{background:var(--card);border:1px solid transparent;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--edge),var(--shadow)}
 .card header{display:flex;align-items:center;gap:12px;padding:12px 16px;color:#fff}
 .card header img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:50%;padding:4px}
 .card header .who{font-weight:600;font-size:var(--fs-body);line-height:1.25}.card header .what{font-size:var(--fs-small)}
 .card .body{padding:14px 16px 16px}.status{font-size:var(--fs-h2);font-weight:600;line-height:1.25;margin:0 0 .5em}
-dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0;font-size:var(--fs-body)}dt{color:var(--muted)}dd{margin:0}
+dl{display:grid;grid-template-columns:fit-content(45%) minmax(0,1fr);gap:4px 14px;margin:0;font-size:var(--fs-body)}dt{color:var(--muted)}dd{margin:0;overflow-wrap:break-word}
 .meta{color:var(--muted);font-size:var(--fs-small);margin-top:.9em}
-table{border-collapse:collapse;width:auto;margin:.6em 0 1.2em;font-size:var(--fs-body)}
-th,td{border-bottom:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}th.num,td.num{text-align:right}
+.tablewrap{max-width:100%;overflow-x:auto;margin:.6em 0 1.2em}table{border-collapse:collapse;width:auto;font-size:var(--fs-body)}
+th,td{border-bottom:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}th.num,td.num{text-align:right}td:first-child,th:first-child{white-space:nowrap}
 ul{padding-left:1.2em}li{margin:.35em 0}.timeline li{margin:.7em 0}.timeline time{font-weight:600}
 .rules h3{margin:1.5em 0 .3em;font-size:var(--fs-h3)}blockquote{margin:.6em 0;padding:.5em 1em;border:1px solid transparent;background:var(--card);border-radius:8px;box-shadow:0 0 0 1px var(--edge),var(--shadow)}blockquote p{margin:.4em 0}
 .event{margin:1.2em 0}.event h3{margin:0 0 .3em;font-size:var(--fs-body)}.small{color:var(--muted);font-size:var(--fs-small)}
-.musings{margin-top:3em;padding:18px 20px;border-radius:12px;background:var(--gray);box-shadow:var(--shadow)}.musings h2{margin:0 0 .3em;border:0;padding:0;font-size:var(--fs-h3)}.musings .note{margin:0 0 .9em;font-size:var(--fs-small);font-weight:600;color:var(--muted)}.musings blockquote{margin:0;padding:0;border:0;background:none;box-shadow:none;font-style:italic}.musings blockquote p{margin:.6em 0}
-.more{margin-top:3em;padding:16px 18px;border:1px solid transparent;border-radius:12px;background:var(--card);box-shadow:0 0 0 1px var(--edge),var(--shadow)}.more h2{margin:0 0 .4em;border:0;padding:0;font-size:var(--fs-h3)}.more p{margin:0}
+.musings{margin-top:3em;padding:18px 20px;border-radius:12px;background:var(--gray);box-shadow:var(--shadow)}.musings h2{margin:0 0 .3em;font-size:var(--fs-h3)}.musings .note{margin:0 0 .9em;font-size:var(--fs-small);font-weight:600;color:var(--muted)}.musings blockquote{margin:0;padding:0;border:0;background:none;box-shadow:none;font-style:italic}.musings blockquote p{margin:.6em 0}
+.more{margin-top:3em;padding:16px 18px;border:1px solid transparent;border-radius:12px;background:var(--card);box-shadow:0 0 0 1px var(--edge),var(--shadow)}.more h2{margin:0 0 .4em;font-size:var(--fs-h3)}.more p{margin:0}
 p.detail{margin:0 0 .5em}
 footer{margin-top:2em;color:var(--muted);font-size:var(--fs-caption);letter-spacing:.027em;border-top:1px solid var(--line);padding-top:1em}
 @media (max-width:600px){:root{--control-h:44px}}
@@ -78,7 +79,7 @@ function cellKey(td){if(!td)return '';const t=td.querySelector('time[datetime]')
 document.querySelectorAll('table').forEach(t=>{
   const head=t.tHead,body=t.tBodies[0];if(!head||!body||body.rows.length<2)return;
   const ths=[...head.rows[head.rows.length-1].cells];
-  ths.forEach((th,i)=>{th.setAttribute('aria-sort','none');th.setAttribute('role','button');th.tabIndex=0;
+  ths.forEach((th,i)=>{th.setAttribute('aria-sort','none');th.tabIndex=0;
     const go=()=>{const dir=th.getAttribute('aria-sort')==='ascending'?'descending':'ascending';ths.forEach(h=>h.setAttribute('aria-sort','none'));th.setAttribute('aria-sort',dir);
       const rows=[...body.rows];rows.sort((a,b)=>{const x=cellKey(a.cells[i]),y=cellKey(b.cells[i]);const r=typeof x==='number'&&typeof y==='number'?x-y:typeof x==='number'?-1:typeof y==='number'?1:String(x).localeCompare(String(y));return dir==='ascending'?r:-r;});
       rows.forEach(r=>body.appendChild(r));};
@@ -210,7 +211,7 @@ def diff_table(old_fields, new_fields):
             rows.append(f"<tr><td>{esc(name)}</td><td data-ste=\"quote\">{esc(before) or '&mdash;'}</td><td data-ste=\"quote\">{esc(after) or '&mdash;'}</td></tr>")
     if not rows:
         return "<p class=\"small\">Only expanded details changed.</p>"
-    return "<table><thead><tr><th>Field</th><th>Before</th><th>After</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table>"
+    return "<div class=\"tablewrap\"><table><thead><tr><th>Field</th><th>Before</th><th>After</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table></div>"
 
 
 def record_table(old, new):
@@ -222,7 +223,7 @@ def record_table(old, new):
         name, _, value = re.sub(r"\s+", " ", line).partition(" ")
         pairs.setdefault(name, ["", ""])[1] = value
     rows = [f"<tr><td>{esc(k)}</td><td data-ste=\"quote\">{esc(v[0])}</td><td data-ste=\"quote\">{esc(v[1])}</td></tr>" for k, v in pairs.items() if v[0] != v[1]]
-    return "<table><thead><tr><th>Record line</th><th>Before</th><th>After</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table>"
+    return "<div class=\"tablewrap\"><table><thead><tr><th>Record line</th><th>Before</th><th>After</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table></div>"
 
 
 def change_log_html():
@@ -237,7 +238,7 @@ def change_log_html():
         school = event["school"]
         kind = event["type"]
         if kind == "baseline":
-            body = f'<p class="small">Tracking started. {event["games"]} games on the schedule page.</p>'
+            body = f'<p class="small">Tracking started. The schedule page listed {event["games"]} games.</p>'
             title = f"{school}: first snapshot"
         elif kind == "record":
             title = f"{school}: published record changed"
@@ -277,8 +278,8 @@ def main():
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
 <style>{CSS}</style></head><body><main>
 <div class="top"><div><h1>The Chicago and North Central Kerfuffle</h1>
-<p class="sub">UChicago and North Central (IL) did not play their September 30, 2026 women's soccer game. UChicago lists it as a forfeit. North Central lists it as postponed. The NCAA lists it as canceled. The tracker checks both schools' schedule pages about every 10 days and records each change.</p></div>
-<div class="ctl"><span class="seglabel" id="lbl-theme">Theme</span><div class="seg" role="group" aria-labelledby="lbl-theme"><button type="button" class="th" data-theme="light">Light</button><button type="button" class="th" data-theme="dark">Dark</button></div></div></div>
+<p class="sub">UChicago and North Central (IL) did not play their September 30, 2026 women's soccer game. UChicago lists it as a forfeit. North Central and the NCAA list it as canceled. The tracker checks both schools' schedule pages about every 10 days and records each change.</p></div>
+<div class="ctl"><span class="seglabel" id="lbl-theme">Theme</span><div class="seg" role="group" aria-labelledby="lbl-theme"><button type="button" class="th" data-theme="light"><span class="lbl" data-t="Light">Light</span></button><button type="button" class="th" data-theme="dark"><span class="lbl" data-t="Dark">Dark</span></button></div></div></div>
 <h2 id="now">Current listings</h2>
 <div class="cards">
 {chr(10).join(school_card(s) for s in SCHOOLS)}
